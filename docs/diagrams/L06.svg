@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#F7F5F0"/>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#D9D3C7"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#g)"/>
+  <text x="48" y="56" font-family="Inter, Arial" font-size="22" fill="#1A1A1A">Systemdr · QuizDeck L06</text>
+  <text x="48" y="96" font-family="Inter, Arial" font-size="36" font-weight="700" fill="#1A1A1A">Classes & Objects</text>
+  <rect x="80" y="160" width="200" height="80" rx="8" fill="#fff" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="100" y="208" font-family="Inter, Arial" font-size="18" fill="#1A1A1A">Idea / Spec</text>
+  <path d="M290 200 H380" stroke="#C45C26" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="390" y="160" width="200" height="80" rx="8" fill="#fff" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="430" y="208" font-family="Inter, Arial" font-size="18" fill="#1A1A1A">Java Code</text>
+  <path d="M600 200 H690" stroke="#C45C26" stroke-width="3"/>
+  <rect x="700" y="160" width="200" height="80" rx="8" fill="#fff" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="735" y="208" font-family="Inter, Arial" font-size="18" fill="#1A1A1A">Run / Test</text>
+  <rect x="200" y="320" width="560" height="100" rx="8" fill="#fff" stroke="#C45C26" stroke-width="3"/>
+  <text x="230" y="380" font-family="Inter, Arial" font-size="22" fill="#1A1A1A">Card, Deck, Attempt domain</text>
+  <text x="48" y="510" font-family="Inter, Arial" font-size="16" fill="#666">systemdrd.com</text>
+</svg>

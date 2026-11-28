@@ -1,0 +1,34 @@
+TITLE:
+Java Beginner #09: CSV Save Load | QuizDeck #Shorts
+
+SCHEDULE:
+2026-12-06 18:00 IST (Asia/Kolkata)
+
+FORMAT:
+YouTube Shorts (9:16) — upload the Shorts MP4 from videos/out/shorts/
+
+PLAYLIST:
+Hands-on Java Shorts | Build QuizDeck
+
+DESCRIPTION:
+Learn Java in under a minute — QuizDeck Lesson 09: CSV Save Load.
+
+Persist cards to disk. Part of Systemdr Hands-on Coding: Beginner Java (10 daily Shorts).
+
+GitHub: <REPO_URL>/tree/main/quizdeck-L09
+Full series playlist: Hands-on Java Shorts | Build QuizDeck
+Systemdr, Inc. · https://systemdrd.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=quizdeck_L09
+
+#Java #JavaTutorial #LearnJava #Shorts #Systemdr
+
+TAGS:
+java shorts, java tutorial for beginners, learn java, beginner java, quizdeck, hands on coding, systemdr, java project, maven java, coding shorts, programming shorts
+
+AUDIENCE:
+Not made for kids
+
+CATEGORY:
+Education
+
+FILE:
+videos/out/shorts/L09-shorts-quizdeck-*.mp4

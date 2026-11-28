@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+data/
+*.tmp
+tools/
+videos/work/
+.generated-*
+.DS_Store
+__pycache__/
+*.pyc

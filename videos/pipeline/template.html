@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+:root{
+  --bg:#F7F5F0; --grid:#D9D3C7; --ink:#1A1A1A; --muted:#5C5C5C;
+  --accent:#C45C26; --soft:#F3E6DC; --card:#152033; --card-key:#FFB07A;
+  --card-str:#9FE0B8; --card-cmt:#8A96AD; --edge:#AEB8CE;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+#bg{position:absolute;inset:0;background-image:radial-gradient(var(--grid) 1.5px,transparent 1.5px);background-size:36px 36px;opacity:.8}
+.top{position:absolute;left:56px;right:56px;top:72px}
+.kicker{font-size:26px;font-weight:800;letter-spacing:3px;color:var(--accent)}
+.title{font-size:52px;font-weight:800;letter-spacing:-1px;line-height:1.08;margin-top:14px}
+.title em{font-style:normal;color:var(--accent)}
+#diagram{position:absolute;left:40px;right:40px;top:280px;height:720px}
+#diagram svg{width:100%;height:100%}
+.node rect{fill:#fff;stroke:#C9D1E3;stroke-width:3}
+.node.on rect{stroke:var(--accent);stroke-width:5}
+.node text{font-family:Inter,Segoe UI,Arial;fill:var(--ink);font-size:30px;font-weight:800}
+.sub{font-size:22px;fill:var(--muted)!important;font-weight:500}
+.edge{stroke:var(--edge);stroke-width:4;fill:none}
+#card{position:absolute;left:56px;right:56px;top:1040px;height:220px;background:var(--card);border-radius:24px;padding:28px 32px;
+ font-family:Consolas,"DejaVu Sans Mono",monospace;font-size:28px;line-height:1.45;color:#D6E0F0;white-space:pre-wrap;overflow:hidden}
+#card .k{color:var(--card-key)} #card .s{color:var(--card-str)} #card .c{color:var(--card-cmt)}
+#cap{position:absolute;left:48px;right:48px;top:1320px;height:280px;display:flex;align-items:center;justify-content:center;text-align:center;
+ font-size:44px;font-weight:800;line-height:1.25}
+#cap b{color:var(--accent)}
+.foot{position:absolute;left:56px;right:56px;bottom:48px;display:flex;justify-content:space-between;font-size:24px;color:#6B7690;font-weight:600}
+.foot .brand{color:var(--ink);font-weight:800}
+.foot .brand span{color:var(--accent)}
+#end{position:absolute;inset:0;background:var(--bg);display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+#end.show{display:flex}
+#end .logo{width:140px;height:140px;border-radius:34px;background:var(--ink);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:84px;font-weight:800}
+#end .brand{font-size:72px;font-weight:800}
+#end .brand span{color:var(--accent)}
+#end .tag{font-size:32px;color:var(--muted);font-weight:600;text-align:center;padding:0 40px}
+#end .url{font-size:44px;font-weight:800;color:var(--accent);margin-top:10px}
+#end .follow{font-size:34px;font-weight:700;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div class="top">
+  <div class="kicker" id="kicker">HANDS-ON JAVA · SHORTS</div>
+  <div class="title" id="title">Lesson title</div>
+</div>
+<div id="diagram"></div>
+<div id="card"></div>
+<div id="cap"></div>
+<div class="foot"><div class="brand">Systemdr<span>, Inc.</span></div><div id="footRight">QuizDeck</div></div>
+<div id="end">
+  <div class="logo">S</div>
+  <div class="brand">Systemdr<span>, Inc.</span></div>
+  <div class="tag">Hands-on Coding · Beginner Java</div>
+  <div class="url">systemdrd.com</div>
+  <div class="follow">Follow for Part 2 →</div>
+</div>
+<script>
+window.SCENE = {
+  kicker: "HANDS-ON JAVA · SHORTS",
+  title: "Lesson",
+  caption: "Caption",
+  card: "// code",
+  active: [],
+  end: false,
+  diagram: ""
+};
+function applyScene(s){
+  window.SCENE = Object.assign(window.SCENE, s||{});
+  const sc = window.SCENE;
+  document.getElementById('kicker').textContent = sc.kicker || 'HANDS-ON JAVA · SHORTS';
+  document.getElementById('title').innerHTML = sc.title || '';
+  document.getElementById('cap').innerHTML = '<div>'+(sc.caption||'')+'</div>';
+  document.getElementById('card').innerHTML = sc.card || '';
+  document.getElementById('diagram').innerHTML = sc.diagram || '';
+  document.getElementById('footRight').textContent = sc.footer || 'QuizDeck';
+  document.querySelectorAll('#diagram .node').forEach(n => n.classList.remove('on'));
+  (sc.active||[]).forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.classList.add('on');
+  });
+  document.getElementById('end').classList.toggle('show', !!sc.end);
+}
+applyScene(window.SCENE);
+</script>
+</body>
+</html>
