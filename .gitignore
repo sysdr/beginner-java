@@ -15,3 +15,7 @@ __pycache__/
 *.pyc
 
 .github/workflows/
+
+scripts/client_secret.json
+scripts/youtube_token.json
+scripts/upload-results.json
