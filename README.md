@@ -14,7 +14,7 @@ Each lesson is a complete Maven module: clone → build → test → run → dem
 ## Quick start
 
 ```bash
-git clone <YOUR_GITHUB_URL>/beginner-java.git
+git clone https://github.com/sysdr/beginner-java.git
 cd beginner-java
 mvn -q test
 mvn -q -pl quizdeck-L01 test
@@ -66,3 +66,8 @@ Calendar + Studio packs: [`docs/SCHEDULE.md`](docs/SCHEDULE.md) · [`docs/youtub
 
 Line-art diagrams, narration scripts, and video metadata follow Systemdr production standards.  
 Course promise: write code → execute → test → verify → demo features end to end.
+
+
+## Next course
+
+Advanced Java Banking Design: https://systemdrd.com/courses/advanced-java-banking-design/

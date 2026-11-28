@@ -1,0 +1,16 @@
+Learn Java in under a minute — QuizDeck Lesson 06: OOP Objects.
+
+Card Deck Attempt.
+
+Source code (this lesson):
+https://github.com/sysdr/beginner-java/tree/main/quizdeck-L06
+
+Full course repo:
+https://github.com/sysdr/beginner-java
+
+Next: Advanced Java Banking Design
+https://systemdrd.com/courses/advanced-java-banking-design/
+
+Systemdr, Inc. · https://systemdrd.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=quizdeck_L06
+
+#Java #JavaTutorial #LearnJava #Shorts #Systemdr

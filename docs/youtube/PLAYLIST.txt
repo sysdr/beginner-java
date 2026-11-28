@@ -4,13 +4,12 @@ Hands-on Java Shorts | Build QuizDeck
 PLAYLIST DESCRIPTION:
 Learn beginner Java by building QuizDeck — 10 daily YouTube Shorts from Systemdr, Inc.
 
-Each Short: diagram + narration + the exact Maven commands to run the lesson module.
-
-GitHub: <REPO_URL>
+Code: https://github.com/sysdr/beginner-java
+Next course: https://systemdrd.com/courses/advanced-java-banking-design/
 Website: https://systemdrd.com
 
 VISIBILITY:
-Public
+Public playlist (videos remain Private/Draft until published)
 
 ORDER:
 L01 … L10 Shorts

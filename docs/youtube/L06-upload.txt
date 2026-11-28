@@ -1,11 +1,12 @@
 TITLE:
 Java Beginner #06: OOP Objects | QuizDeck #Shorts
 
-SCHEDULE:
-2026-12-03 18:00 IST (Asia/Kolkata)
+SCHEDULE / VISIBILITY:
+DRAFT / Private (do not publish yet)
+Suggested schedule later: 2026-12-03 18:00 IST
 
 FORMAT:
-YouTube Shorts (9:16) — upload the Shorts MP4 from videos/out/shorts/
+YouTube Shorts (9:16)
 
 PLAYLIST:
 Hands-on Java Shorts | Build QuizDeck
@@ -13,16 +14,23 @@ Hands-on Java Shorts | Build QuizDeck
 DESCRIPTION:
 Learn Java in under a minute — QuizDeck Lesson 06: OOP Objects.
 
-Card Deck Attempt. Part of Systemdr Hands-on Coding: Beginner Java (10 daily Shorts).
+Card Deck Attempt.
 
-GitHub: <REPO_URL>/tree/main/quizdeck-L06
-Full series playlist: Hands-on Java Shorts | Build QuizDeck
+Source code (this lesson):
+https://github.com/sysdr/beginner-java/tree/main/quizdeck-L06
+
+Full course repo:
+https://github.com/sysdr/beginner-java
+
+Next: Advanced Java Banking Design
+https://systemdrd.com/courses/advanced-java-banking-design/
+
 Systemdr, Inc. · https://systemdrd.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=quizdeck_L06
 
 #Java #JavaTutorial #LearnJava #Shorts #Systemdr
 
 TAGS:
-java shorts, java tutorial for beginners, learn java, beginner java, quizdeck, hands on coding, systemdr, java project, maven java, coding shorts, programming shorts
+java shorts, java tutorial for beginners, learn java, beginner java, quizdeck, hands on coding, systemdr, java project, maven java, coding shorts, programming shorts, advanced java
 
 AUDIENCE:
 Not made for kids
@@ -31,4 +39,4 @@ CATEGORY:
 Education
 
 FILE:
-videos/out/shorts/L06-shorts-quizdeck-*.mp4
+C:\Users\HP\git\beginner-java\videos\out\shorts\L06-shorts-quizdeck-classes-objects.mp4

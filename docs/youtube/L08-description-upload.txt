@@ -1,0 +1,16 @@
+Learn Java in under a minute — QuizDeck Lesson 08: Exceptions.
+
+Recover bad input.
+
+Source code (this lesson):
+https://github.com/sysdr/beginner-java/tree/main/quizdeck-L08
+
+Full course repo:
+https://github.com/sysdr/beginner-java
+
+Next: Advanced Java Banking Design
+https://systemdrd.com/courses/advanced-java-banking-design/
+
+Systemdr, Inc. · https://systemdrd.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=quizdeck_L08
+
+#Java #JavaTutorial #LearnJava #Shorts #Systemdr
